@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رويال للعطور الفاخرة | أفضل العطور في الإمارات</title>
+    
+    <!-- SEO Meta Tags (لجوجل) -->
+    <meta name="description" content="متجر رويال للعطور. اكتشف مجموعتنا الحصرية من العطور الفاخرة، العود، المسك، والعنبر المصممة لأصحاب الذوق الرفيع. توصيل سريع داخل الإمارات.">
+    <meta name="keywords" content="عطور، عطور فاخرة، عود، مسك، عنبر، عطور في الإمارات، شراء عطور أونلاين، رويال للعطور">
+    <meta name="author" content="رويال للعطور">
+    
+    <!-- Open Graph (للمشاركة على واتساب وفيسبوك) -->
+    <meta property="og:title" content="رويال للعطور الفاخرة 👑">
+    <meta property="og:description" content="تشكيلة حصرية من أرقى العطور الشرقية والفرنسية، اطلب الآن وتألق بشخصيتك الملكية.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=800">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-crown"></i> رويال للعطور
+        </div>
+        <nav>
+            <a href="#products" style="color: #fff; text-decoration: none; font-size: 1.1rem; margin-right: 20px;">المجموعة الحصرية</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>عطور تعكس شخصيتك الملكية</h1>
+            <p>اكتشف مجموعتنا الحصرية من العطور الفاخرة المصممة خصيصاً لأصحاب الذوق الرفيع.</p>
+            <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">تصفح المجموعة <i class="fa-solid fa-arrow-down"></i></button>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products-section">
+        <h2 class="section-title">المجموعة الحصرية</h2>
+        <div id="productsGrid" class="grid">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeOrderModal()">&times;</span>
+            <h2 class="gold-text" style="color: var(--gold); margin-bottom: 10px; text-align: center;">إتمام الطلب</h2>
+            <p id="modalProductName" style="text-align: center; color: #ccc; margin-bottom: 20px; font-size: 1.2rem;"></p>
+            
+            <input type="hidden" id="productId">
+            
+            <input type="text" id="clientName" placeholder="الاسم الكريم" class="form-input">
+            <input type="tel" id="clientPhone" placeholder="رقم الهاتف (مثال: 0501234567)" class="form-input" dir="ltr">
+            <input type="text" id="address" placeholder="المدينة والعنوان بالتفصيل" class="form-input">
+            
+            <button class="btn-primary" style="width: 100%; border-radius: 8px;" onclick="submitOrder()">تأكيد الشراء 🛒</button>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal hidden">
+        <div class="modal-content" style="text-align: center;">
+            <i class="fa-solid fa-circle-check" style="font-size: 5rem; color: #28a745; margin-bottom: 20px;"></i>
+            <h2 style="color: #fff; margin-bottom: 10px;">تم تسجيل طلبك بنجاح!</h2>
+            <p style="color: #ccc; margin-bottom: 30px;">سيتواصل معك مندوبنا قريباً لتأكيد موعد التوصيل.</p>
+            <button class="btn-primary" onclick="closeSuccessModal()">إغلاق</button>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 30px; background: #000; border-top: 1px solid #333; margin-top: 50px;">
+        <p style="color: #666;">© 2026 رويال للعطور الفاخرة - جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
